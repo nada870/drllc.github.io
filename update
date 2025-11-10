@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>DRLLC - Remote Operation Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/logo.png" alt="DRLLC Logo">
+    <h1>DRLLC</h1>
+  </div>
+  <p>Professional Remote Operation Solutions</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+  <a class="whatsapp" href="https://wa.me/0000000000" target="_blank">WhatsApp</a>
+</nav>
+
+<div class="container">
+  <h2>Welcome to DRLLC</h2>
+  <p>
+    We provide remote employees and full operational management for Saudi companies, delivering high efficiency, fast performance and professional service.
+  </p>
+
+  <p>
+    Our team works remotely to support businesses, reduce operational costs and improve productivity.
+  </p>
+</div>
+
+<footer>
+  © 2025 DRLLC - All rights reserved
+</footer>
+
+</body>
+</html>
